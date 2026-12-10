@@ -392,7 +392,7 @@ export function moveDemoLeadToPartner(email: string, partnerNotes: string) {
       phone: lead.phone,
       campaign_name: lead.campaign_name,
       partner_since: now,
-      partner_notes,
+      partner_notes: partnerNotes,
       deal_signed_at: now,
       first_email_sent_at: lead.first_email_sent_at || now,
       meeting_datetime: lead.meeting_datetime || now,
